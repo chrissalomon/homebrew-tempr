@@ -2,28 +2,28 @@
 class Tempr < Formula
   desc "Sign in, chat, and run agentic coding tasks against your Tempr license from the terminal"
   homepage "https://temprhq.io"
-  version "0.9.30"
+  version "0.9.31"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://temprhq.io/cli/v0.9.30/tempr-0.9.30-osx-arm64.tar.gz"
-      sha256 "a5c4c47fe3bd2e706cba66e34c44ec0fae4831e1763393c48e91efd8266a11df"
+      url "https://temprhq.io/cli/v0.9.31/tempr-0.9.31-osx-arm64.tar.gz"
+      sha256 "8b5b37cd563c48bf52eabf3ef33f9a6c8704011a127769e35559fd43145bd902"
     end
     on_intel do
-      url "https://temprhq.io/cli/v0.9.30/tempr-0.9.30-osx-x64.tar.gz"
-      sha256 "50a7b679cf8059bbfd5431eb159e0103bf861332e05a54a998fafc0a9baf8baf"
+      url "https://temprhq.io/cli/v0.9.31/tempr-0.9.31-osx-x64.tar.gz"
+      sha256 "57a9e3c01462d772e3a3fa89a2704695504d02a2ca38d4542676e9f0e948b584"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://temprhq.io/cli/v0.9.30/tempr-0.9.30-linux-arm64.tar.gz"
-      sha256 "b5eaf02ed8405d80ef83ebfb413fa7fe72b8f4ce69435ba18060045465469428"
+      url "https://temprhq.io/cli/v0.9.31/tempr-0.9.31-linux-arm64.tar.gz"
+      sha256 "aac681e827367d1a65b57c2af77aa64e52a6f16cf29cc0e701f1320f40f8bed4"
     end
     on_intel do
-      url "https://temprhq.io/cli/v0.9.30/tempr-0.9.30-linux-x64.tar.gz"
-      sha256 "1973b9305dc617d40432cd8726162959d6e7959acd05da047645a583238097fe"
+      url "https://temprhq.io/cli/v0.9.31/tempr-0.9.31-linux-x64.tar.gz"
+      sha256 "02037ec9d84cae030083cce5c8ff8c5d90beaa9a1d045f00c9dd81985d04826f"
     end
   end
 
